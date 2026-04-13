@@ -1,0 +1,53 @@
+-- =============================================================================
+-- Context: <context-name>
+-- Modeled: <date>
+-- Description: <one-line description>
+-- =============================================================================
+
+-- =============================================================================
+-- Entity Types
+-- =============================================================================
+
+-- <EntityName> (.<RefAttribute>) is an entity type.
+
+-- =============================================================================
+-- Fact Types (Relationships)
+-- =============================================================================
+
+-- <Entity1> <predicate> <Entity2> / <Entity2> <inverse> <Entity1>.
+
+-- =============================================================================
+-- Constraints
+-- =============================================================================
+
+-- Cardinality
+-- Each <Entity1> <predicate> <cardinality> <Entity2>.
+
+-- Mandatory
+-- It is obligatory that each <Entity> <predicate> some <Entity2>.
+
+-- Value Constraints
+-- <Entity>.<Attribute> is one of {<values>}.
+
+-- Uniqueness
+-- For each <Entity1> and <Entity2>, at most one <Entity3> exists.
+
+-- Subset / Equality / Exclusion
+-- If some <Entity1> <pred1> some <Entity2> then that <Entity1> <pred2> some <Entity3>.
+
+-- Ring Constraints
+-- It is impossible that some <Entity> <predicate> that <Entity>.
+
+-- =============================================================================
+-- State Machines
+-- =============================================================================
+
+-- Status '<name>' is initial in State Machine Definition '<EntityType>'.
+-- Transition '<event>' is from Status '<source>'.
+-- Transition '<event>' is to Status '<target>'.
+
+-- =============================================================================
+-- Derivation Rules
+-- =============================================================================
+
+-- <Entity>.<Derived> is derived as <expression>.
