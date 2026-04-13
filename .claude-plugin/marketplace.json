@@ -1,0 +1,32 @@
+{
+  "name": "arest",
+  "owner": {
+    "name": "Chris Risner",
+    "email": "crisner1978@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "AREST domain modeling toolkit — compile domain facts into applications using FORML 2 readings",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "arest",
+      "source": "./",
+      "description": "AREST domain modeling toolkit with interactive modeling, review, derive, audit, and generate skills. Based on the AREST paper by Samuel Lippert (Drivly Inc).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Chris Risner"
+      },
+      "category": "development",
+      "keywords": [
+        "domain-modeling",
+        "forml2",
+        "orm2",
+        "arest",
+        "state-machines",
+        "api-design",
+        "schema-generation"
+      ]
+    }
+  ]
+}
